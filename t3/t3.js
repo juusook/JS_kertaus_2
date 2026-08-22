@@ -19,10 +19,8 @@ for (const numero of numbers) {
   }
 }
 
-const targetRow = document.querySelector('#target');
-
 let cell = '';
 for (const numero of even) {
   cell += `<td>${numero}</td>`;
 }
-targetRow.innerHTML = cell;
+document.querySelector('#target').innerHTML = cell;
