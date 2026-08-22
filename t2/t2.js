@@ -20,4 +20,3 @@ else {
 numbers.pop();
 console.log(numbers);
 console.log(numbers.sort((a,b) => a - b));
-
