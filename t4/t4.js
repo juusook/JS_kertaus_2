@@ -14,7 +14,7 @@ console.log(sortArray(numbers));
 console.log(numbers);
 
 function sortArray2(data) {
-  return data.toSorted();   //Modernimpi tapa, tekee suoraan uuden arrayn alkuperäisestä.
+  return data.toSorted((a, b) => a - b);   //Modernimpi tapa, tekee suoraan uuden arrayn alkuperäisestä.
 }
 
 const more_numbers = [2, 3, 54, 6, 1, 18, 95, 775, 124, 678];
