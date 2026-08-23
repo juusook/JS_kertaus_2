@@ -1,30 +1,21 @@
 'use strict';
 
-const leffa1 = {
-  title: 'The Matrix',
-  rating: 5,
-}
+const user_input = Number(prompt('Kuinka monta elokuvaa haluat arvioida?: '))
+const leffat = [];
 
-const leffa2 = {
-  title: 'Star wars',
-  rating: 4,
-}
 
-const leffa3 = {
-  title: 'Jaws',
-  rating: 3,
+for (let i = 0; i < user_input; i++) {
+  const title = prompt(`Anna elokuvan ${i + 1} nimi:`);
+  const rating = Number(prompt(`Anna elokuvalle "${title}" arvosana (1-5):`));
+  leffat.push({ title: title, rating: rating });
 }
-
-const leffat = [leffa1, leffa2, leffa3];
 
 leffat.sort(function (a, b) {
   return b.rating - a.rating;
 });
 
-console.log(leffat);
-
 document.querySelector('#suosikki').innerText = `suosikkileffa on ${leffat[0].title}`;
 
 for (const leffa of leffat) {
-  document.querySelector('#leffat').innerHTML += '<li>${leffa.title}, ${leffa.rating}</li>'
+  document.querySelector('#leffat').innerHTML += `<li>${leffa.title}, ${leffa.rating}</li>`;
 }
