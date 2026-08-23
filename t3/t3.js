@@ -18,7 +18,6 @@ for (const numero of numbers) {
     even.push(numero);
   }
 }
-
 let cell = '';
 for (const numero of even) {
   cell += `<td>${numero}</td>`;
